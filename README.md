@@ -177,6 +177,10 @@ Programs are organised into two folders:
 | [24.py](./01_Actual_Lab_Problems/24.py) | Bank Account | Constructor, deposit and withdrawal methods | Complete |
 | [25.py](./01_Actual_Lab_Problems/25.py) | Time Addition | Private attributes, `__add__` operator overloading | Complete |
 | [26.py](./01_Actual_Lab_Problems/26.py) | Publisher, Book, Python | Inheritance, base constructors, method overriding | Complete |
+| [27.py](./01_Actual_Lab_Problems/27.py) | Copy Odd Lines Between Files | Context managers (`with open`), `enumerate()`, modulo line filtering | Complete |
+| [28.py](./01_Actual_Lab_Problems/28.py) | Read CSV Rows as Lists | `csv.reader`, file I/O with `newline=""`, row iteration | Complete |
+| [29.py](./01_Actual_Lab_Problems/29.py) | Read Specific CSV Columns | `csv.DictReader`, `fieldnames`, column selection via list comprehension | Complete |
+| [30.py](./01_Actual_Lab_Problems/30.py) | Write & Read Dictionary CSV | `csv.DictWriter`, `writeheader()`, `writerow()`, `csv.DictReader` | Complete |
 
 ---
 
@@ -914,6 +918,38 @@ Displays Python book details through a three-level inheritance hierarchy, base-c
 python3 01_Actual_Lab_Problems/26.py
 ```
 
+### Lab 27: Copy Odd Lines Between Files (`01_Actual_Lab_Problems/27.py`)
+
+Copies all odd-numbered lines from a user-specified source file into a destination file.
+
+```bash
+python3 01_Actual_Lab_Problems/27.py
+```
+
+### Lab 28: Read CSV Rows as Lists (`01_Actual_Lab_Problems/28.py`)
+
+Reads each row from a given CSV file using `csv.reader` and prints it as a list of strings.
+
+```bash
+python3 01_Actual_Lab_Problems/28.py
+```
+
+### Lab 29: Read Specific CSV Columns (`01_Actual_Lab_Problems/29.py`)
+
+Displays available CSV column headers via `csv.DictReader`, prompts for comma-separated column names, and prints the selected column values for each row.
+
+```bash
+python3 01_Actual_Lab_Problems/29.py
+```
+
+### Lab 30: Write & Read Dictionary CSV (`01_Actual_Lab_Problems/30.py`)
+
+Builds a Python dictionary from user input, writes it to a CSV file with `csv.DictWriter`, then reads back and prints each row using `csv.DictReader`.
+
+```bash
+python3 01_Actual_Lab_Problems/30.py
+```
+
 ---
 
 ## Repository Structure
@@ -947,6 +983,10 @@ CET_MCA_1st_Sem_Python_Programming/
 │   ├── 24.py             # Bank account deposit and withdrawal
 │   ├── 25.py             # Add times with private attributes and overloaded +
 │   ├── 26.py             # Publisher, Book, Python inheritance example
+│   ├── 27.py             # Copy odd-numbered lines from one file to another
+│   ├── 28.py             # Read CSV rows and print each as a list of strings
+│   ├── 29.py             # Read and print selected columns from a CSV file
+│   ├── 30.py             # Write a dictionary to CSV, read it back, and display
 │   └── graphics/
 │       ├── __init__.py
 │       ├── rectangle.py
