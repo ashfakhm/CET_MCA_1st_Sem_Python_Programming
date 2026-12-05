@@ -2,10 +2,9 @@
 
 
 def factorial(number):
-    result = 1
-    for value in range(2, number + 1):
-        result *= value
-    return result
+    if number <= 1:
+        return 1
+    return number * factorial(number - 1)
 
 
 number = int(input("Enter a non-negative number: "))
